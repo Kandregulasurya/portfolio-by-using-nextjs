@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import TechStack from "@/components/ui/TechStack";
 import About from "@/components/About";
 import Skills from "@/components/Skills";
 import Experience from "@/components/Experience";
@@ -8,14 +9,21 @@ import Certifications from "@/components/Certifications";
 import GithubStats from "@/components/GithubStats";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import ScrollProgress from "@/components/ui/ScrollProgress";
+import CursorGlow from "@/components/ui/CursorGlow";
+import BackToTop from "@/components/ui/BackToTop";
 
 export default function Home() {
   return (
-    <main className="bg-[#FAFAFA]">
+    <main className="relative">
+      <ScrollProgress />
+      <CursorGlow />
 
       <Navbar />
 
       <Hero />
+
+      <TechStack />
 
       <About />
 
@@ -33,6 +41,7 @@ export default function Home() {
 
       <Footer />
 
+      <BackToTop />
     </main>
   );
 }
